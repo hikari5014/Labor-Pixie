@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-10T16:03:10+08:00",
+  "checked_at": "2026-12-11T17:33:32+08:00",
   "checks": {
     "laws": {
-      "ok": false,
-      "checked_at": "2026-12-10T16:03:10+08:00",
-      "last_success": "2026-12-09T12:00:48+08:00",
-      "message": "抓取失敗： HTTP Error 500: Internal Server Error"
+      "ok": true,
+      "checked_at": "2026-12-11T17:33:32+08:00",
+      "last_success": "2026-12-11T17:33:32+08:00",
+      "message": "有更新： gender-equality-in-employment-act、employment-insurance-act → 資料版本 2026-12-11"
     },
     "calendar": {
       "ok": true,
-      "checked_at": "2026-12-10T16:03:10+08:00",
-      "last_success": "2026-12-10T16:03:10+08:00",
+      "checked_at": "2026-12-11T17:33:32+08:00",
+      "last_success": "2026-12-11T17:33:32+08:00",
       "message": "行事曆沒有變動（已有 2026、2027 年）"
     }
   },
@@ -25,7 +25,7 @@
       {
         "id": "employment-insurance-act",
         "name": "就業保險法",
-        "modified_on": "2022-01-12"
+        "modified_on": "2026-12-02"
       },
       {
         "id": "employment-service-act",
@@ -35,7 +35,7 @@
       {
         "id": "gender-equality-in-employment-act",
         "name": "性別平等工作法",
-        "modified_on": "2023-08-16"
+        "modified_on": "2026-12-02"
       },
       {
         "id": "labor-incident-act",

@@ -1,7 +1,7 @@
 {
   "format": "labor-pixie-data",
   "format_version": 1,
-  "data_version": "2026-10-16",
+  "data_version": "2026-12-11",
   "files": [
     "cases/contract.json",
     "cases/hours.json",
